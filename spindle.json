@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "name": "Perchance Image Generator",
+  "identifier": "perchance_image_gen",
+  "author": "simplefan",
+  "github": "https://github.com/simplefan-ai/perchance-image-gen",
+  "homepage": "https://null.perchance.org/ai-text-to-image-generator",
+  "description": "Adds a Perchance AI image generator tab to the landing page drawer.",
+  "permissions": [],
+  "entry_backend": null,
+  "entry_frontend": "dist/frontend.js",
+  "minimum_lumiverse_version": "1.0.0"
+}
